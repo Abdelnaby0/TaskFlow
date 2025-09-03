@@ -1,0 +1,322 @@
+@font-face {
+  font-family: mainfont;
+  src: url("CaviarDreams_Bold.ttf");
+}
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lora", serif;
+  font-weight: bold;
+  color: white !important;
+  scroll-behavior: smooth;
+}
+:root {
+  --main: #214177;
+  --second: #3667a6;
+  --third: #82a6cb;
+  --fourth: #bdd8f1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 1000 !important;
+}
+.header {
+  overflow: hidden;
+}
+.mt-6 {
+  margin-top: 20rem !important;
+}
+.pt-6 {
+  padding-top: 12rem !important;
+}
+.pt-7 {
+  padding-top: 20rem !important;
+}
+.w-15 {
+  width: 15% !important;
+}
+.top-10 {
+  top: 1rem !important;
+  margin-left: 14% !important;
+}
+.bg-body {
+  background-color: #1d335b !important;
+}
+.nav-link {
+  color: white !important;
+  transition: color 0.3s ease-in-out;
+}
+.nav-link:hover {
+  color: var(--third) !important;
+}
+.mybtn {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: white;
+  background-color: #1b5fd3;
+  padding: 0.5em 1.4em;
+  border: none;
+  border-radius: 1.5rem;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.mybtn span:not(:nth-child(6)) {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  height: 40px;
+  width: 40px;
+  background-color: rgb(0, 0, 162);
+  border-radius: 50%;
+  transition: 0.6s ease;
+}
+
+.mybtn span:nth-child(6) {
+  position: relative;
+}
+
+.mybtn span:nth-child(1) {
+  transform: translate(-3.3em, -4em);
+}
+
+.mybtn span:nth-child(2) {
+  transform: translate(-6em, 1.3em);
+}
+
+.mybtn span:nth-child(3) {
+  transform: translate(-0.2em, 1.8em);
+}
+
+.mybtn span:nth-child(4) {
+  transform: translate(3.5em, 1.4em);
+}
+
+.mybtn span:nth-child(5) {
+  transform: translate(3.5em, -3.8em);
+}
+
+.mybtn:hover span:not(:nth-child(6)) {
+  transform: translate(-50%, -50%) scale(4);
+  transition: 1.8s ease;
+}
+
+.cardScale {
+  cursor: pointer;
+  transition: all 0.45s ease-in-out;
+}
+.cardScale:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.card-text {
+  font-size: 0.9rem !important;
+}
+.card-title,
+.card-text {
+  color: var(--main) !important;
+}
+.icon {
+  background: var(--main) !important;
+  border-radius: 50px !important;
+}
+.mylist {
+  color: var(--second) !important;
+}
+.pay {
+  color: var(--third) !important;
+}
+/* From Uiverse.io by PriyanshuGupta28 */
+.checkbox-wrapper:hover .check {
+  stroke-dashoffset: 0;
+}
+
+.checkbox-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+}
+
+.checkbox-wrapper .background {
+  fill: var(--second);
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+
+.checkbox-wrapper .stroke {
+  fill: none;
+  stroke: #fff;
+  stroke-miterlimit: 10;
+  stroke-width: 2px;
+  stroke-dashoffset: 100;
+  stroke-dasharray: 100;
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+
+.checkbox-wrapper .check {
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2px;
+  stroke-dashoffset: 22;
+  stroke-dasharray: 22;
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  margin: 0;
+  opacity: 0;
+  -appearance: none;
+  -webkit-appearance: none;
+}
+
+.checkbox-wrapper input[type="checkbox"]:hover {
+  cursor: pointer;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + svg .background {
+  fill: #0dcaf0;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + svg .stroke {
+  stroke-dashoffset: 0;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + svg .check {
+  stroke-dashoffset: 0;
+}
+.copyright {
+  background-color: #1d335b !important;
+  height: 100px;
+  width: 100%;
+  height: 100%;
+}
+.scale {
+  transition: transform 0.8s ease-in-out;
+  cursor: pointer;
+}
+.scale:hover {
+  transform: rotate(360deg) scale(1.2);
+}
+.button {
+  position: relative;
+  padding: 7px 18px;
+  border-radius: 6px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  background-color: #0dcaf0;
+  transition: all 0.2s ease;
+}
+
+.button:active {
+  transform: scale(0.96);
+}
+
+.button:before,
+.button:after {
+  position: absolute;
+  content: "";
+  width: 150%;
+  left: 50%;
+  height: 100%;
+  transform: translateX(-50%);
+  z-index: -1000;
+  background-repeat: no-repeat;
+}
+
+.button:hover:before {
+  top: -70%;
+  background-image: radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, transparent 20%, #0dcaf0 20%, transparent 30%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, transparent 10%, #0dcaf0 15%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%);
+  background-size: 10% 10%, 20% 20%, 15% 15%, 20% 20%, 18% 18%, 10% 10%, 15% 15%,
+    10% 10%, 18% 18%;
+  background-position: 50% 120%;
+  animation: greentopBubbles 0.6s ease;
+}
+
+@keyframes greentopBubbles {
+  0% {
+    background-position: 5% 90%, 10% 90%, 10% 90%, 15% 90%, 25% 90%, 25% 90%,
+      40% 90%, 55% 90%, 70% 90%;
+  }
+
+  50% {
+    background-position: 0% 80%, 0% 20%, 10% 40%, 20% 0%, 30% 30%, 22% 50%,
+      50% 50%, 65% 20%, 90% 30%;
+  }
+
+  100% {
+    background-position: 0% 70%, 0% 10%, 10% 30%, 20% -10%, 30% 20%, 22% 40%,
+      50% 40%, 65% 10%, 90% 20%;
+    background-size: 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%;
+  }
+}
+
+.button:hover::after {
+  bottom: -70%;
+  background-image: radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, transparent 10%, #0dcaf0 15%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%),
+    radial-gradient(circle, #0dcaf0 20%, transparent 20%);
+  background-size: 15% 15%, 20% 20%, 18% 18%, 20% 20%, 15% 15%, 20% 20%, 18% 18%;
+  background-position: 50% 0%;
+  animation: greenbottomBubbles 0.6s ease;
+}
+
+@keyframes greenbottomBubbles {
+  0% {
+    background-position: 10% -10%, 30% 10%, 55% -10%, 70% -10%, 85% -10%,
+      70% -10%, 70% 0%;
+  }
+
+  50% {
+    background-position: 0% 80%, 20% 80%, 45% 60%, 60% 100%, 75% 70%, 95% 60%,
+      105% 0%;
+  }
+
+  100% {
+    background-position: 0% 90%, 20% 90%, 45% 70%, 60% 110%, 75% 80%, 95% 70%,
+      110% 10%;
+    background-size: 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%;
+  }
+}
+.trans {
+  opacity: 0;
+}
+.appear {
+  animation: appearance 2s ease-in-out forwards;
+}
+@keyframes appearance {
+  to {
+    opacity: 1;
+  }
+}
